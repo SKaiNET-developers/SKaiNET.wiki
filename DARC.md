@@ -1,6 +1,9 @@
 
 # DARC development workflow
 
+<img width="423" height="431" alt="DARC-logo" src="https://github.com/user-attachments/assets/a266e80d-71c9-48c7-943d-fe5686710018" />
+
+
 The **DARC** process (Document, Assess, Research, Code) is a cyclical, document-driven methodology designed to enable collaboration between data scientists (with expertise in machine learning, data science, and Python) and Kotlin/Java developers (with skills in clean code, Git, and software development practices) to build **SKaiNET**, a Kotlin-based machine learning framework. It supports iterative development, accommodates diverse skill sets, and ensures high-quality deliverables through structured documentation, systematic validation, and modern development practices.
 
 ## DARC Properties
